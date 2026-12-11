@@ -1,5 +1,20 @@
 [
   {
+    "id": "map-071",
+    "name": "Nghịch Phàm Vi Tiên",
+    "image": "assets/71nghichphamvitien.jpg"
+  },
+  {
+    "id": "map-070",
+    "name": "Di Tích Săn Giết",
+    "image": "assets/70ditichsangiet.jpg"
+  },
+  {
+    "id": "map-069",
+    "name": "Tự Do Chiến Tranh",
+    "image": "assets/69tudochientranh.jpg"
+  },
+  {
     "id": "map-068",
     "name": "Kỳ Tích Hạp Cốc",
     "image": "assets/68kytichhapcoc.jpg"
