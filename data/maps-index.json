@@ -1,5 +1,20 @@
 [
   {
+    "id": "map-074",
+    "name": "Phù Thanh Độ Kinh",
+    "image": "assets/74phuthanhdokinh.jpg"
+  },
+  {
+    "id": "map-073",
+    "name": "Bạo Quân Tam Quốc",
+    "image": "assets/73baoquantmquoc.jpg"
+  },
+  {
+    "id": "map-072",
+    "name": "Bất Tử Tộc",
+    "image": "assets/72battutoc.jpg"
+  },
+  {
     "id": "map-071",
     "name": "Nghịch Phàm Vi Tiên",
     "image": "assets/71nghichphamvitien.jpg"
