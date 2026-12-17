@@ -371,3 +371,24 @@ footer { border-top: 1px solid var(--line); color: var(--muted); }
   filter: brightness(1.08);
   transform: translateY(-1px);
 }
+.toolbar > div {
+  width: 100%;
+}
+
+.toolbar .toolbar-title {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 12px;
+}
+
+.toolbar .visitor-count {
+  margin-left: auto;
+  font-size: 20px;
+  font-weight: 700;
+  color: #f0b84b;
+  white-space: nowrap;
+  text-align: right;
+  text-shadow: 0 0 8px rgba(240, 184, 75, 0.2);
+}
