@@ -53,15 +53,19 @@
   <div>
     <div class="toolbar-title">
 
-      <a href="index.html" class="maps-title">
-        Maps
-      </a>
+  <a href="index.html" class="maps-title">
+    Maps
+  </a>
 
-      <a href="cheats.html" class="section-btn">
-        Mã JJCHEATS
-      </a>
+  <a href="cheats.html" class="section-btn">
+    Mã JJCHEATS
+  </a>
 
-    </div>
+  <span id="visitorCount" class="visitor-count">
+  ❤️Cảm ơn ... bạn đã ghé thăm!❤️
+</span>
+
+</div>
 
     <p id="resultCount"></p>
   </div>
@@ -84,7 +88,54 @@
     <span>© <span id="year"></span></span>
   </div>
 </footer>
+<!-- Firebase visitor counter -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
 
+<script>
+(function () {
+  const firebaseConfig = {
+    apiKey: "AIzaSyCEjYts4d4zjsnGpFIGvAm-G5lmXMkCfsk",
+    authDomain: "bodemtruycap.firebaseapp.com",
+    databaseURL: "https://bodemtruycap-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "bodemtruycap",
+    storageBucket: "bodemtruycap.firebasestorage.app",
+    messagingSenderId: "988148784519",
+    appId: "1:988148784519:web:8036c73f8c24122b9cc722",
+    measurementId: "G-D1ZWL1PPKY"
+  };
+
+  try {
+    if (!firebase.apps.length) {
+      firebase.initializeApp(firebaseConfig);
+    }
+
+    const db = firebase.database();
+    const countRef = db.ref("visitorCount");
+    const display = document.getElementById("visitorCount");
+
+    // Mỗi lần tải trang sẽ tăng tổng lượt truy cập thêm 1
+    countRef.transaction(function (current) {
+      return (current || 0) + 1;
+    }).catch(function (error) {
+      console.error("Không thể cập nhật lượt truy cập:", error);
+    });
+
+    // Hiển thị số lượt truy cập nhân 10
+    countRef.on("value", function (snapshot) {
+      const count = snapshot.val() || 0;
+
+      if (display) {
+        display.textContent =
+  "❤️Cảm ơn " + (count * 11).toLocaleString("vi-VN") + " bạn đã ghé thăm!❤️";
+      }
+    });
+
+  } catch (error) {
+    console.error("Lỗi Firebase:", error);
+  }
+})();
+</script>
 <script src="app.js"></script>
 </body>
 </html>
