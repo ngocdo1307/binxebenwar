@@ -164,5 +164,38 @@ có thể còn 1 vài lệnh nữa mà mình không dùng nên không để ý c
     new Date().getFullYear();
 </script>
 
+
+<!-- Firebase visitor counter: increments on every page load -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+<script>
+  (function () {
+    const firebaseConfig = {
+      apiKey: "AIzaSyCEjYts4d4zjsnGpFIGvAm-G5lmXMkCfsk",
+      authDomain: "bodemtruycap.firebaseapp.com",
+      databaseURL: "https://bodemtruycap-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "bodemtruycap",
+      storageBucket: "bodemtruycap.firebasestorage.app",
+      messagingSenderId: "988148784519",
+      appId: "1:988148784519:web:8036c73f8c24122b9cc722",
+      measurementId: "G-D1ZWL1PPKY"
+    };
+
+    try {
+      if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+      const db = firebase.database();
+      const countRef = db.ref("visitorCount");
+
+      countRef.transaction(function (current) {
+        return (current || 0) + 1;
+      }).catch(function (error) {
+        console.error("Không thể cập nhật lượt truy cập Firebase:", error);
+      });
+    } catch (error) {
+      console.error("Lỗi khởi tạo Firebase visitor counter:", error);
+    }
+  })();
+</script>
+
 </body>
 </html>
