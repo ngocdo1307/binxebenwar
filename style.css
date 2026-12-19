@@ -71,7 +71,7 @@ nav a:hover, nav a.active { color: var(--text); }
   border-bottom: 1px solid var(--line);
 
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.30)),
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url("assets/anhnen1.jpg");
 
   background-size: cover;
@@ -322,6 +322,33 @@ footer { border-top: 1px solid var(--line); color: var(--muted); }
   align-items: center;
   justify-content: space-between;
   font-size: 12px;
+}
+
+.guide-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.guide-links a {
+  display: block;
+  padding: 14px 18px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  color: #fff;
+  background: #1677d2;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.guide-links a:last-child {
+  background: #d93636;
+}
+
+.guide-links a:hover {
+  opacity: 0.85;
 }
 
 @media (max-width: 700px) {
