@@ -1,5 +1,20 @@
 [
   {
+    "id": "map-079",
+    "name": "Tam Quốc Kịch Chiến",
+    "image": "assets/79tamquockichchien.jpg"
+  },
+  {
+    "id": "map-078",
+    "name": "Chung Cực Thánh Điển",
+    "image": "assets/78chungcucthanhdien.jpg"
+  },
+  {
+    "id": "map-077",
+    "name": "Hắc Hồn Khải Kỳ Lục",
+    "image": "assets/77hachonkhaikyluc.jpg"
+  },
+  {
     "id": "map-076",
     "name": "Võ Lâm Kỳ Hiệp TD",
     "image": "assets/76volamkyhieptd.jpg"
