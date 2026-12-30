@@ -1,0 +1,8 @@
+  {
+    "id": "map-081",
+    "name": "Tuyệt Đối Ma Thú Chiến",
+    "image": "assets/81tuyetdoimathuchien.jpg",
+    "notes": "MAP đã edit 81: Tuyệt Đối Ma Thú Chiến\nHero sinh tồn tiến hóa - max vip 100\n\nbật lại các logic tăng chỉ sơ cơ bản của hero ( map bị khóa )\nunlock full , exp x10 chỉ vậy thôi đã bá lắm rồi\n\ncode: unlockfix : mỗi quái tăng 100 vàng 50 giết địch số 2 công chính 1 all chỉ số\n( cho trụ đánh cũng tính của hero để nghịch =)) )\n\nmap gốc trên kênh thevangamer các bác qua đó chơi thử rồi quay nha :v\nnên chơi chay trước cho vui\nbật fix sẽ rất mạnh, dễ chán. khó quá thì hãy bật fix :v\nmình chơi và test trên 1.27dz các bạn có thể thử ở các bản war khác.",
+    "downloadUrl": "https://drive.google.com/file/d/1vZ1I-yeic7ozBmeomnytXfRt4_4phlxF/view?usp=drive_link",
+    "videoUrl": "https://youtu.be/yyhn6xR9y3A"
+  }
