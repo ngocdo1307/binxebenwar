@@ -1,5 +1,15 @@
 [
   {
+    "id": "map-083",
+    "name": "Tiên Nhân Chi Thượng",
+    "image": "assets/83tiennhanchithuong.jpg"
+  },
+  {
+    "id": "map-082",
+    "name": "Xạ Thủ Chiến Kỳ 2",
+    "image": "assets/82xathuchienky2.jpg"
+  },
+  {
     "id": "map-081",
     "name": "Tuyệt Đối Ma Thú Chiến",
     "image": "assets/81tuyetdoimathuchien.jpg"
